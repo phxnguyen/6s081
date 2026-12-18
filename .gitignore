@@ -20,3 +20,6 @@ t0
 labs/xv6-labs-2023/
 # local notes (không commit)
 *-local.md
+# OSTEP book (không commit - file lớn)
+Operating Systems - Three Easy Pieces.pdf
+*ostep*.pdf
