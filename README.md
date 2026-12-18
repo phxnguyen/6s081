@@ -9,13 +9,13 @@
 
 ## Checklist 
 
-### Lab util (`util` — 4/5)
+### Lab util (`util` — 5/5)
 
 - [x] `sleep`
 - [x] `pingpong`
 - [x] `primes`
 - [x] `find`
-- [ ] `xargs`
+- [x] `xargs`
 
 ### Lab pgtbl (branch `pgtbl` — 2/3) 
 
